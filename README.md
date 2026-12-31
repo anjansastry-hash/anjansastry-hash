@@ -32,6 +32,6 @@ The full list is on [Sessionize](https://sessionize.com/anjaneya-sastry-kappagan
 
 #### Day job and the rest
 
-Lead Principal at AT&T, with 25+ years in enterprise and telecom BSS, the ordering and billing systems behind a phone company. I was AT&T's solution architect for the first iPhone launch. Aerospace engineer by training. Professional tabla player.
+Lead Principal Solution Architect at AT&T, with 25+ years in enterprise and telecom BSS, the ordering and billing systems behind a phone company. I was AT&T's solution architect for the first iPhone launch. Aerospace engineer by training. Professional tabla player.
 
 [LinkedIn](https://www.linkedin.com/in/anjsastry) · [Sessionize](https://sessionize.com/anjaneya-sastry-kappagantu/)
